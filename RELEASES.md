@@ -47,6 +47,28 @@ Committing, pushing, tagging and publishing require explicit user authorization.
 
 The README's latest-release installation links resolve to the current stable release.
 
+## v1.1.1 — published 28 December 2026
+
+Published v1.1.1 as the latest stable release: a patch version for the Black Monk Staff name and the Normal quality label. The four assets are the unchanged files from the successful Verify and package run for the release commit. The run triggered by the signed tag also passed before publication.
+
+### GitHub verification
+
+| Environment | Python | PowerShell | Result |
+| --- | --- | --- | --- |
+| Ubuntu 22.04.5 LTS | 3.8.18 | 7.6.10 | 82 tests: 79 passed, 3 Windows-only skips |
+| Ubuntu 26.04.1 LTS | 3.14.11 | 7.6.11 | 82 tests: 79 passed, 3 Windows-only skips |
+| macOS (GitHub-hosted) | 3.14.11 | 7.6.11 | 82 tests: 79 passed, 3 Windows-only skips |
+| Windows Server 2025 (10.0.26100) | 3.14.11 | 7.6.11 | 82 tests: 72 passed, 10 Unix-only skips |
+| Windows Server 2025 (10.0.26100) | 3.14.11 | Windows PowerShell 5.1.26100.34029 | All 5 installer tests passed |
+
+### Local verification
+
+Verified on 28 December 2026 using macOS 27.2.1 and Python 3.15.3: 82 tests ran, with 74 passing and 8 skipped. Three native Windows checks and five PowerShell checks were unavailable; PowerShell was not installed.
+
+After publication, all four release downloads matched the verified GitHub Actions assets. A temporary installation from the published Unix archive passed four live PNG downloads across command, interactive and UTF-16 BOM/CRLF batch modes, including both Black Monk names and paths with spaces and brackets. With user approval, the three runtime files were then installed in `~/.local/bin`, where the same checks passed.
+
+The repository is private, so the README installation commands and both installers return HTTP 404 without authentication. The published installers were therefore not run; the local installation used an authenticated download of the release archive.
+
 ## v1.1.0 — published 16 November 2026
 
 Published v1.1.0 as the latest stable release. All four release assets were published together from a successful Verify and package run; both installers are pinned to v1.1.0. The repository history was later restarted, so the original release commit and CI runs are no longer available; v1.1.0 was re-released from the new history on 15 December 2026.
