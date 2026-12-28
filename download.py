@@ -37,7 +37,7 @@ DEFAULT_WORKERS = 6
 CATALOGUE_PATH = Path(__file__).resolve().with_name("catalogue.json")
 
 QUALITY_WORD = {
-    1: "Common",
+    1: "Normal",
     2: "Good",
     3: "Outstanding",
     4: "Excellent",
