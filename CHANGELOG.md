@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.1.1 — 28 December 2026
+
+- Make Black Monk Staff the main item name, matching the game data. Black Monk Stave remains available as an alias.
+- Call quality 1 Normal instead of Common, matching the game. Accepted values and filenames are unchanged.
+
 ## v1.1.0 — 16 November 2026
 
 Published as the [latest stable release](https://github.com/lukejanicke/download/releases/tag/v1.1.0).
