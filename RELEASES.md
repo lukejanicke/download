@@ -67,7 +67,7 @@ Verified on 28 December 2026 using macOS 27.2.1 and Python 3.15.3: 82 tests ran,
 
 After publication, all four release downloads matched the verified GitHub Actions assets. A temporary installation from the published Unix archive passed four live PNG downloads across command, interactive and UTF-16 BOM/CRLF batch modes, including both Black Monk names and paths with spaces and brackets. With user approval, the three runtime files were then installed in `~/.local/bin`, where the same checks passed.
 
-The repository is private, so the README installation commands and both installers return HTTP 404 without authentication. The published installers were therefore not run; the local installation used an authenticated download of the release archive.
+The repository was private at publication, so the local installation used an authenticated download of the release archive. It was made public later on 28 December 2026. All four public downloads then matched the verified assets, and the README's macOS/Linux command passed fresh-install and update checks in an isolated home directory with spaces and brackets, preserving the existing test profile. The installed runtime passed four live PNG downloads across command, interactive and batch modes. The published PowerShell installer was not run; its coverage comes from the GitHub verification above.
 
 ## v1.1.0 — published 16 November 2026
 
