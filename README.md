@@ -50,7 +50,7 @@ Item requests use `Name <tier> [enchant] [quality]`. The first integer starts th
 - Quality: `1`–`5`; defaults to `1`.
 
 ```text
-1 Common  2 Good  3 Outstanding  4 Excellent  5 Masterpiece
+1 Normal  2 Good  3 Outstanding  4 Excellent  5 Masterpiece
 ```
 
 Only each item's supported values are accepted. Look up names and options in [catalogue.json](catalogue.json). The five gathering journal names select empty journal icons.

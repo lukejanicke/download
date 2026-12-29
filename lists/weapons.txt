@@ -82,7 +82,7 @@ Rift Glaive
 Quarterstaff
 Iron-clad Staff
 Double Bladed Staff
-Black Monk Stave, Black Monk Staff
+Black Monk Staff, Black Monk Stave
 Soulscythe
 Staff of Balance
 Grailseeker

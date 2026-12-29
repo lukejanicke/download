@@ -28,7 +28,7 @@ from functools import lru_cache
 from pathlib import Path
 from typing import Dict, Iterable, List, Mapping, Sequence, Tuple
 
-VERSION = "1.1.0"
+VERSION = "1.1.1"
 
 BASE_URL = "https://render.albiononline.com/v1/item/"
 SPELL_BASE_URL = "https://render.albiononline.com/v1/spell/"
@@ -37,7 +37,7 @@ DEFAULT_WORKERS = 6
 CATALOGUE_PATH = Path(__file__).resolve().with_name("catalogue.json")
 
 QUALITY_WORD = {
-    1: "Common",
+    1: "Normal",
     2: "Good",
     3: "Outstanding",
     4: "Excellent",

@@ -40,7 +40,7 @@
     "Beef Sandwich": {"id":"MEAL_SANDWICH","tiers":[8],"enchant":3,"quality":1},
     "Beef Stew": {"id":"MEAL_STEW","tiers":[8],"enchant":3,"quality":1},
     "Berserk Potion": {"id":"POTION_BERSERK","tiers":[4,6,8],"enchant":3,"quality":1},
-    "Black Monk Stave": {"id":"2H_COMBATSTAFF_MORGANA","tiers":[4,5,6,7,8],"enchant":4,"quality":5},
+    "Black Monk Staff": {"id":"2H_COMBATSTAFF_MORGANA","tiers":[4,5,6,7,8],"enchant":4,"quality":5},
     "Black Panther": {"id":"UNIQUE_MOUNT_BLACK_PANTHER_ADC","tiers":[8],"enchant":0,"quality":1},
     "Blackbog Clam": {"id":"FISH_FRESHWATER_SWAMP_RARE","tiers":[7],"enchant":0,"quality":1},
     "Blackbog Clam Soup": {"id":"MEAL_SOUP_FISH","tiers":[5],"enchant":3,"quality":1},
@@ -988,7 +988,7 @@
     "Wings of Fire": "IMMUNEAREA"
   },
   "aliases": {
-    "Black Monk Staff": "Black Monk Stave",
+    "Black Monk Stave": "Black Monk Staff",
     "Rosalia's Diary": "Tome of Spells",
     "The Hand of Khor": "Greataxe",
     "Vendetta's Wrath": "Great Fire Staff"
